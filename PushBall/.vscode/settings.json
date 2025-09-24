@@ -1,0 +1,14 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "Devkit": {
+      "path": "C:\\raylib\\w64devkit\\w64devkit.exe"
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "files.associations": {
+    "cmath": "cpp"
+  }, // hoặc "PowerShell" cũng được
+//   "C_Cpp.intelliSenseEngine": "Tag Parser",
+// // "C_Cpp.intelliSenseEngineFallback": "Disabled",
+//     "editor.formatOnSave": false    
+}
